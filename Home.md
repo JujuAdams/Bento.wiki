@@ -1,0 +1,12 @@
+<h1 align="center">The Bento Wiki</h1>
+
+<p align="center">v0.0.0</p>
+
+Bento is a UI framework for GameMaker Studio 2 that emulates portions of the CSS Grid and Flexbox standards used in HTML/CSS. Bento is, at its core, a layout system designed to make UI construction less of a chore. This wiki will help you understand [Bento's API](https://github.com/JujuAdams/scribble/wiki/(0.0.0)-GML-Functions) and [element format](https://github.com/JujuAdams/scribble/wiki/(0.0.0)-Elements) to allow you to get the most out of the library.
+
+&nbsp;
+
+|[![About & Support](https://raw.githubusercontent.com/wiki/JujuAdams/bento/images/aboutsupport.png)](https://github.com/JujuAdams/bento/wiki/(0.0.0)-About-&-Support)|[![Features](https://raw.githubusercontent.com/wiki/JujuAdams/bento/images/features.png)](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Features)|[![Setting Up](https://raw.githubusercontent.com/wiki/JujuAdams/bento/images/settingup.png)](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Setting-Up)|[![GML Functions](https://raw.githubusercontent.com/wiki/JujuAdams/bento/images/functions.png)](https://github.com/JujuAdams/bento/wiki/(0.0.0)-GML-Functions)|
+|----------------------|----------------------|----------------------|----------------------|
+|<p align="center">[About & Support](https://github.com/JujuAdams/bento/wiki/(0.0.0)-About-&-Support)</p>|<p align="center">[Features](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Features)</p>|<p align="center">[Setting Up](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Setting-Up)</p>|<p align="center">[GML Functions](https://github.com/JujuAdams/bento/wiki/(0.0.0)-GML-Functions)</p>|
+|Who made Bento and how to get help| Synopsis of Bento's features | Basic setup guide for new users | Every Bento function and how to use them in common situations |
