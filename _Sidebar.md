@@ -18,6 +18,6 @@
 
 [Properties](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Properties)
 
-[Methods](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Methods)
+[Callbacks](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Callbacks)
 
 [GML Functions](https://github.com/JujuAdams/bento/wiki/(0.0.0)-GML-Functions)
