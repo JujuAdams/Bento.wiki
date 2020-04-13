@@ -10,7 +10,7 @@
 
 ------
 
-[Macros](https://github.com/JujuAdams/bento/wiki/(0.0.0)-__bento_config)
+[Configuration](https://github.com/JujuAdams/bento/wiki/(0.0.0)-__bento_config)
 
 [Styles](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Styles)
 
