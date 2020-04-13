@@ -8,6 +8,8 @@
 
 [Setting Up](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Setting-Up)
 
+[Elements](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Elements)
+
 ------
 
 [Configuration](https://github.com/JujuAdams/bento/wiki/(0.0.0)-__bento_config)
