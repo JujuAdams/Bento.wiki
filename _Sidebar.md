@@ -21,3 +21,5 @@
 [Callbacks](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Callbacks)
 
 [GML Functions](https://github.com/JujuAdams/bento/wiki/(0.0.0)-GML-Functions)
+
+[Element Methods](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Element-Methods)
