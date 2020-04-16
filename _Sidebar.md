@@ -4,7 +4,7 @@
 
 [About & Support](https://github.com/JujuAdams/bento/wiki/(0.0.0)-About-&-Support)
 
-[Features](https://github.com/JujuAdams/bento/wiki/(0.0.03)-Features)
+[Features](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Features)
 
 [Setting Up](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Setting-Up)
 
