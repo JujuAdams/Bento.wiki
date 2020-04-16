@@ -18,6 +18,8 @@
 
 [Callbacks](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Callbacks)
 
+[Box Model](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Box-Model)
+
 ------
 
 [Configuration](https://github.com/JujuAdams/bento/wiki/(0.0.0)-__bento_config)
