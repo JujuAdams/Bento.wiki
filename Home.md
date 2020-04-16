@@ -2,7 +2,7 @@
 
 <p align="center">v0.0.0</p>
 
-Bento is a UI framework for GameMaker Studio 2 that emulates portions of the CSS Grid and Flexbox standards used in HTML/CSS. Bento is, at its core, a layout system designed to make UI construction less of a chore. This wiki will help you understand [Bento's API](https://github.com/JujuAdams/scribble/wiki/(0.0.0)-GML-Functions) and [element format](https://github.com/JujuAdams/scribble/wiki/(0.0.0)-Elements) to allow you to get the most out of the library.
+Bento is a UI framework for GameMaker Studio 2 that emulates portions of the CSS Grid and Flexbox standards used in HTML/CSS. Bento is, at its core, a layout system designed to make UI construction less of a chore. This wiki will help you understand [Bento's API](https://github.com/JujuAdams/scribble/wiki/(0.0.0)-Functions) and [element format](https://github.com/JujuAdams/scribble/wiki/(0.0.0)-Elements) to allow you to get the most out of the library.
 
 &nbsp;
 
