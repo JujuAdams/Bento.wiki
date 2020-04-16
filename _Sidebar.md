@@ -24,6 +24,6 @@
 
 [Configuration](https://github.com/JujuAdams/bento/wiki/(0.0.0)-__bento_config)
 
-[Functions](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Functions)
+[Functions & Methods](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Functions-&-Methods)
 
 [Examples](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Examples)
