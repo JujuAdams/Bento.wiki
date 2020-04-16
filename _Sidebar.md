@@ -24,4 +24,4 @@
 
 [Configuration](https://github.com/JujuAdams/bento/wiki/(0.0.0)-__bento_config)
 
-[GML Functions](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Functions)
+[Functions](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Functions)
