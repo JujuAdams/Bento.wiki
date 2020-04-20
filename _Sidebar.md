@@ -4,7 +4,7 @@
 
 [About & Support](https://github.com/JujuAdams/bento/wiki/(0.0.0)-About-&-Support)
 
-[Features](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Features)
+[Features By Example](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Examples)
 
 [Setting Up](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Setting-Up)
 
@@ -25,5 +25,3 @@
 [Configuration](https://github.com/JujuAdams/bento/wiki/(0.0.0)-__bento_config)
 
 [Functions & Methods](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Functions-&-Methods)
-
-[Examples](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Examples)
