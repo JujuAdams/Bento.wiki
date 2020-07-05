@@ -14,11 +14,11 @@
 
 [Box Model](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Box-Model)
 
-[Styles](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Styles)
-
 [Properties](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Properties)
 
-[Callbacks](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Callbacks)
+[Alignment](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Alignment)
+
+[Events](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Events)
 
 ------
 
