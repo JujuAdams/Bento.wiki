@@ -2,8 +2,6 @@
 
 -----
 
-[About & Support](https://github.com/JujuAdams/bento/wiki/(0.0.0)-About-&-Support)
-
 [Examples](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Examples)
 
 [Setting Up](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Setting-Up)
