@@ -1,5 +1,5 @@
 <p align="center"><img src="https://raw.githubusercontent.com/JujuAdams/bento/master/LOGO_small.png" style="display:block; margin:auto; width:300px"></p>
-<h1 align="center">Wiki for v0.0.0</h1>
+<h1 align="center">v0.0.0</h1>
 
 &nbsp;
 
