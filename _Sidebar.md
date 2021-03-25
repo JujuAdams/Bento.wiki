@@ -10,12 +10,6 @@
 
 ------
 
-[Elements](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Elements)
-
-[Events](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Events)
-
-------
-
 [Configuration](__BentoConfig)
 
 [Functions & Methods](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Functions-&-Methods)
