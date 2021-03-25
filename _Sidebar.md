@@ -12,8 +12,6 @@
 
 [Elements](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Elements)
 
-[Box Model](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Box-Model)
-
 [Properties](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Properties)
 
 [Alignment](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Alignment)
