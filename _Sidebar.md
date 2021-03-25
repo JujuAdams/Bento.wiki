@@ -14,8 +14,6 @@
 
 [Properties](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Properties)
 
-[Alignment](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Alignment)
-
 [Events](https://github.com/JujuAdams/bento/wiki/(0.0.0)-Events)
 
 ------
